@@ -15,3 +15,10 @@ carrito[0] = "Hamburguesa";  // cambia el de la posición 0
 console.log(carrito);        // [ 'Hamburguesa', 'Gaseosa' ]
 
 console.log(carrito.length);
+
+// for
+for (let i = 1; i <= 3; i++) {
+
+  console.log("Empacando producto #" + i);
+
+}
