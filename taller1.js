@@ -22,3 +22,5 @@ for (let i = 1; i <= 3; i++) {
   console.log("Empacando producto #" + i);
 
 }
+//subir cambios para que se vea bonito
+//mas cambios jijijig
